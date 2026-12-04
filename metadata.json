@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "A sleek dark calculator that unlocks a private on-device vault for photos, videos, and files via a secret 4-digit PIN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
