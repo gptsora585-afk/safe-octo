@@ -8,14 +8,13 @@ jobs:
       - uses: actions/setup-java@v5
         with:
           distribution: 'temurin'
-          java-version: '17'
+          java-version: '21'
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.7'
+          gradle-version: '9.3.1'
       - name: Build Debug APK
         run: |
           PROJECT_DIR=$(dirname $(find . -name "settings.gradle*" | head -n 1))
-          echo "Found project in: $PROJECT_DIR"
           cd "$PROJECT_DIR"
           gradle assembleDebug
       - name: Upload APK
