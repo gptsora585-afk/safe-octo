@@ -1,0 +1,150 @@
+<resources>
+    <string name="app_name">Calculator</string>
+
+    <!-- App Disguise Names -->
+    <string name="disguise_name_calculator">Calculator</string>
+    <string name="disguise_name_notes">Notes</string>
+    <string name="disguise_name_weather">Weather</string>
+    <string name="disguise_name_compass">Compass</string>
+    <string name="disguise_name_calendar">Calendar</string>
+
+    <!-- App Disguise Settings Screen -->
+    <string name="disguise_screen_title">App Disguise</string>
+    <string name="disguise_screen_subtitle">Choose how this app appears on your home screen and app drawer.</string>
+    <string name="disguise_active_badge">Active</string>
+    <string name="disguise_default_tag">Default</string>
+    <string name="disguise_launcher_delay_note">Note: Your home screen launcher may take a few seconds to refresh the updated icon and app name.</string>
+    <string name="disguise_applied_snackbar">Disguise updated to %1$s. Home screen icon may take a few seconds to refresh.</string>
+    <string name="disguise_desc_calculator">Sleek dark utility calculator</string>
+    <string name="disguise_desc_notes">Minimal everyday notebook</string>
+    <string name="disguise_desc_weather">Local sky &amp; forecast tool</string>
+    <string name="disguise_desc_compass">Outdoor navigation compass</string>
+    <string name="disguise_desc_calendar">Daily schedule &amp; dates</string>
+
+    <!-- Onboarding / First-time PIN Setup -->
+    <string name="setup_badge">PRIVATE VAULT SETUP</string>
+    <string name="setup_title_create">Set your secret PIN</string>
+    <string name="setup_subtitle_create">Choose a 4-digit code. Type it in the calculator and press = to unlock your private vault.</string>
+    <string name="setup_title_confirm">Confirm your PIN</string>
+    <string name="setup_subtitle_confirm">Re-enter your 4-digit code to lock it in.</string>
+    <string name="setup_error_mismatch">PINs did not match. Try again.</string>
+    <string name="setup_hint_footer">Your PIN is encrypted on-device with Android Keystore and never leaves your phone.</string>
+    <string name="setup_action_back">Start Over</string>
+    <string name="setup_success_snackbar">PIN saved. Enter your PIN and press = to open Vault.</string>
+
+    <!-- Change PIN -->
+    <string name="change_pin_title_current">Verify current PIN</string>
+    <string name="change_pin_subtitle_current">Enter your existing 4-digit PIN before setting a new one.</string>
+    <string name="change_pin_title_new">Enter new PIN</string>
+    <string name="change_pin_subtitle_new">Choose a new 4-digit secret code.</string>
+    <string name="change_pin_title_confirm">Confirm new PIN</string>
+    <string name="change_pin_subtitle_confirm">Re-enter your new 4-digit code.</string>
+    <string name="change_pin_error_wrong">Incorrect current PIN.</string>
+    <string name="change_pin_success">Secret PIN updated.</string>
+
+    <!-- Calculator -->
+    <string name="cd_backspace">Delete last digit</string>
+    <string name="cd_equals">Equals</string>
+    <string name="cd_clear">Clear</string>
+    <string name="cd_toggle_sign">Toggle positive or negative</string>
+    <string name="cd_percent">Percent</string>
+    <string name="cd_divide">Divide</string>
+    <string name="cd_multiply">Multiply</string>
+    <string name="cd_subtract">Subtract</string>
+    <string name="cd_add">Add</string>
+    <string name="cd_decimal">Decimal point</string>
+    <string name="calc_error_div_zero">Cannot divide by 0</string>
+    <string name="calc_error_generic">Error</string>
+
+    <!-- Vault Screen -->
+    <string name="vault_title">Private Vault</string>
+    <string name="vault_root_name">Vault Root</string>
+    <string name="vault_subtitle_hidden">Hidden in internal storage</string>
+    <string name="vault_filter_all">All</string>
+    <string name="vault_filter_photos">Photos</string>
+    <string name="vault_filter_videos">Videos</string>
+    <string name="vault_filter_files">Files</string>
+    <string name="vault_empty_title">This folder is empty</string>
+    <string name="vault_empty_subtitle">This folder is empty. Tap + to hide files</string>
+    <string name="vault_empty_filtered_subtitle">No matching items in this folder. Switch filter or tap + to hide files.</string>
+    <string name="vault_empty_cta">Hide Files</string>
+    <string name="vault_cd_import">Import photos, videos, or any file</string>
+    <string name="vault_cd_lock">Lock vault and return to calculator</string>
+    <string name="vault_cd_settings">Change secret PIN</string>
+    <string name="vault_cd_disguise">App Disguise icon and name</string>
+    <string name="vault_cd_select_mode">Select items</string>
+    <string name="vault_cd_cancel_select">Cancel selection</string>
+    <string name="vault_cd_select_all">Select all items</string>
+    <string name="vault_cd_unhide">Unhide and restore</string>
+    <string name="vault_cd_move">Move to folder</string>
+    <string name="vault_cd_delete">Delete permanently</string>
+    <string name="vault_action_unhide">Unhide</string>
+    <string name="vault_action_move">Move</string>
+    <string name="vault_action_delete">Delete</string>
+    <string name="vault_selected_count">%1$d selected</string>
+    <string name="vault_importing">Streaming into private vault…</string>
+    <string name="vault_exporting">Restoring to public storage…</string>
+    <string name="vault_moving">Moving items…</string>
+    <string name="vault_import_success">%1$d item(s) hidden in vault.</string>
+    <string name="vault_originals_deleted">Original source copies removed.</string>
+    <string name="vault_originals_kept">Kept original copies in public storage.</string>
+    <string name="vault_delete_manual_hint">Hidden safely in vault. If originals remain in public storage, remove them there.</string>
+    <string name="vault_export_success">Restored %1$d item(s) to Gallery/Downloads and removed from vault.</string>
+    <string name="vault_export_failed">Could not restore selected items.</string>
+    <string name="vault_move_success">Moved %1$d item(s) to %2$s.</string>
+    <string name="vault_delete_confirm_title">Delete permanently?</string>
+    <string name="vault_delete_confirm_body">This will permanently erase %1$d item(s) from your private vault. This cannot be undone.</string>
+    <string name="vault_unhide_confirm_title">Unhide &amp; Export?</string>
+    <string name="vault_unhide_confirm_body">Restore %1$d item(s) back to public Pictures, Movies, or Downloads and remove them from the private vault?</string>
+    <string name="vault_saf_delete_title">Delete original source files?</string>
+    <string name="vault_saf_delete_body">Your files are safely hidden inside the vault. Remove %1$d original copy(s) from public storage now?</string>
+    <string name="action_delete_originals">Remove Originals</string>
+    <string name="action_keep_originals">Keep Copies</string>
+
+    <!-- Folders & Import Sheet -->
+    <string name="folders_section_title">Folders</string>
+    <string name="folder_new">New Folder</string>
+    <string name="folder_create_title">Create Folder</string>
+    <string name="folder_rename_title">Rename Folder</string>
+    <string name="folder_name_label">Folder name</string>
+    <string name="folder_name_placeholder">e.g. Documents, Travel</string>
+    <string name="folder_delete_title">Delete folder?</string>
+    <string name="folder_delete_body">Delete \"%1$s\" and permanently erase %2$d hidden item(s) inside it?</string>
+    <string name="folder_rename_action">Rename</string>
+    <string name="folder_delete_action">Delete Folder</string>
+    <string name="folder_created_snackbar">Folder \"%1$s\" created.</string>
+    <string name="folder_renamed_snackbar">Folder renamed to \"%1$s\".</string>
+    <string name="folder_deleted_snackbar">Folder deleted.</string>
+    <string name="folder_move_dialog_title">Move to Folder</string>
+    <string name="folder_items_count">%1$d items</string>
+
+    <!-- Import Picker Bottom Sheet -->
+    <string name="import_sheet_title">Hide in Private Vault</string>
+    <string name="import_sheet_target_folder">Save into folder</string>
+    <string name="import_option_media_title">Import Photos &amp; Videos</string>
+    <string name="import_option_media_desc">Use Android Photo Picker to select images and videos</string>
+    <string name="import_option_files_title">Import Any File</string>
+    <string name="import_option_files_desc">Hide PDFs, ZIPs, audio, documents, or any file type</string>
+
+    <!-- File Detail Sheet -->
+    <string name="file_detail_type">Type</string>
+    <string name="file_detail_size">Size</string>
+    <string name="file_detail_folder">Folder</string>
+    <string name="file_detail_added">Hidden on</string>
+    <string name="file_detail_export_downloads">Export to Downloads</string>
+
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_create">Create</string>
+    <string name="action_confirm_delete">Delete Forever</string>
+    <string name="action_confirm_unhide">Restore &amp; Unhide</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_vault_photo">Hidden photo</string>
+    <string name="cd_vault_video">Hidden video</string>
+    <string name="cd_vault_file">Hidden file</string>
+    <string name="cd_video_play_badge">Video item</string>
+    <string name="cd_vault_empty_art">Private vault illustration</string>
+    <string name="cd_folder_options">Folder options</string>
+    <string name="viewer_zoom_hint">Pinch or double-tap to zoom</string>
+    <string name="viewer_video_private_badge">Private Playback</string>
+</resources>
